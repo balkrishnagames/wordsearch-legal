@@ -1,131 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Word Search Puzzle | Balkrishna Enterprise</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      line-height: 1.7;
-      color: #333;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      min-height: 100vh;
-      padding: 20px;
-    }
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background: white;
-      border-radius: 16px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-      padding: 40px;
-    }
-    .header { text-align: center; margin-bottom: 10px; }
-    .logo { font-size: 64px; margin-bottom: 10px; }
-    h1 { color: #1a1a2e; font-size: 32px; margin-bottom: 5px; }
-    .company { color: #666; font-size: 14px; margin-bottom: 30px; }
-    .tagline { text-align: center; color: #555; font-size: 16px; margin: 20px 0 35px; }
-    .features {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 35px;
-    }
-    .feature {
-      background: #f8f9fa;
-      border-radius: 12px;
-      padding: 18px 10px;
-      text-align: center;
-    }
-    .feature .emoji { font-size: 28px; display: block; margin-bottom: 8px; }
-    .feature .label { font-size: 12px; color: #555; font-weight: 600; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 15px;
-      margin-bottom: 20px;
-    }
-    .card {
-      display: block;
-      background: #f8f9fa;
-      border-radius: 12px;
-      padding: 22px 15px;
-      text-align: center;
-      text-decoration: none;
-      color: #333;
-      transition: transform 0.15s, box-shadow 0.15s;
-      border: 1px solid #eee;
-    }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
-    .card .emoji { font-size: 32px; display: block; margin-bottom: 10px; }
-    .card .title { font-weight: 700; font-size: 15px; color: #1a1a2e; }
-    .contact-box {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      color: white;
-      padding: 25px;
-      border-radius: 12px;
-      margin-top: 30px;
-      text-align: center;
-    }
-    .contact-box h3 { color: white; margin-bottom: 10px; }
-    .contact-box a { color: #ffd700; text-decoration: none; font-weight: bold; }
-    .footer {
-      text-align: center;
-      margin-top: 30px;
-      padding-top: 20px;
-      border-top: 1px solid #eee;
-      color: #888;
-      font-size: 12px;
-    }
-    @media (max-width: 600px) {
-      .container { padding: 25px; }
-      h1 { font-size: 24px; }
-      .features, .cards { grid-template-columns: 1fr 1fr; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Search Puzzle | Balkrishna Enterprise</title>
+<meta name="theme-color" content="#2e1060">
+<link rel="icon" href="assets/app.png" type="image/png">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/studio.css">
+<style>:root{--app:#7032e8;--deep:#2e1060;--soft:#efe8fd}</style>
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <div class="logo">🔍</div>
-      <h1>Word Search Puzzle</h1>
-      <div class="company">by Balkrishna Enterprise</div>
-    </div>
-
-    <p class="tagline">A cozy word-search game with 50 hand-crafted levels, unlimited Endless Mode, and 10 topics to explore — pick a difficulty and keep playing.</p>
-
-    <div class="features">
-      <div class="feature"><span class="emoji">🧩</span><span class="label">50 Levels</span></div>
-      <div class="feature"><span class="emoji">♾️</span><span class="label">Endless Mode</span></div>
-      <div class="feature"><span class="emoji">🎯</span><span class="label">10 Topics</span></div>
-    </div>
-
-    <div class="cards">
-      <a class="card" href="privacy-policy.html">
-        <span class="emoji">🔒</span>
-        <span class="title">Privacy Policy</span>
-      </a>
-      <a class="card" href="terms-of-service.html">
-        <span class="emoji">📜</span>
-        <span class="title">Terms of Service</span>
-      </a>
-      <a class="card" href="data-deletion.html">
-        <span class="emoji">🗑️</span>
-        <span class="title">Delete My Data</span>
-      </a>
-    </div>
-
-    <div class="contact-box">
-      <h3>📧 Contact Us</h3>
-      <p>Questions, feedback, or support requests:</p>
-      <p><a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a></p>
-    </div>
-
-    <div class="footer">
-      <p>© 2026 Balkrishna Enterprise. All rights reserved.</p>
-    </div>
-  </div>
+<body class="bg-studio">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="brand" href="index.html"><img src="assets/app.png" width="40" height="40" alt="">Word Search</a><nav aria-label="Word Search pages"><a href="index.html" aria-current=page>Home</a><a href="privacy-policy.html">Privacy policy</a><a href="terms-of-service.html">Terms of service</a><a href="data-deletion.html">Data deletion</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div>
+<p class="made">A game by Balkrishna Games</p>
+<h1>Word Search, in your language</h1><p class="lede">Find hidden words in 16 languages, from Hindi and Tamil to Spanish and Chinese. Tap any word to look up its meaning.</p>
+<div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.balkrishna.wordsearch"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get it on Google Play</a><span class="note">Free to play</span></div></div>
+<div class="tileboard" aria-hidden="true"><i></i><i></i><i class="s"></i><i></i><i></i><img class="icon" src="assets/app.png" width="256" height="256" alt=""><i></i><i></i><i class="c"></i><i></i><i class="m"></i><i></i><i></i></div></div></section>
+<section class="sec"><div class="wrap"><h2>What you get</h2><ul class="feats"><li><h3>16 languages</h3><p>Ten Indian languages and six international ones. Every menu, level and puzzle opens in the language you pick.</p></li><li><h3>Letters that look right</h3><p>Half-letters and conjuncts such as क्ष and ज्ञ stay on one tile, so words look exactly as they should.</p></li><li><h3>Learn as you play</h3><p>Turn on Tap to Search and tap a found word to look up its meaning.</p></li><li><h3>50 levels, then endless</h3><p>Fifty hand-built levels, ten topics and an Endless mode that never runs out.</p></li></ul></div></section>
+<section class="sec"><div class="wrap"><h2>Privacy and help</h2><p class="intro">How Word Search handles your data, the terms of use, and how to reach us at <a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a>.</p><ul class="paper-links"><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms-of-service.html">Terms of service</a></li><li><a href="data-deletion.html">Data deletion</a></li></ul></div></section>
+</main>
+<footer class="more"><div class="wrap">
+<h2>More from Balkrishna Games</h2>
+<p>Small games, hard to put down. All free on Google Play. <a href="https://balkrishnagames.github.io/">See every game and app</a>.</p>
+<ul class="apps"><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.doubleorhalf"><img src="https://balkrishnagames.github.io/assets/icons/doubleorhalf.png" width="72" height="72" alt="" loading="lazy">Double or Half</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.numbersmash"><img src="https://balkrishnagames.github.io/assets/icons/numbersmash.png" width="72" height="72" alt="" loading="lazy">Number Smash</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.sudokumaster"><img src="https://balkrishnagames.github.io/assets/icons/sudoku.png" width="72" height="72" alt="" loading="lazy">Sudoku Master</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.game2048"><img src="https://balkrishnagames.github.io/assets/icons/game2048.png" width="72" height="72" alt="" loading="lazy">2048</a></li><li><a href="https://play.google.com/store/apps/details?id=com.pocketforge.blockforge"><img src="https://balkrishnagames.github.io/assets/icons/blockforge.png" width="72" height="72" alt="" loading="lazy">Block Forge</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.arrowescape"><img src="https://balkrishnagames.github.io/assets/icons/arrowescape.png" width="72" height="72" alt="" loading="lazy">Arrow Escape</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.catnook"><img src="https://balkrishnagames.github.io/assets/icons/catnook.png" width="72" height="72" alt="" loading="lazy">Cat Nook</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.stackblaze"><img src="https://balkrishnagames.github.io/assets/icons/stackblaze.png" width="72" height="72" alt="" loading="lazy">Stack Blaze</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.spindle"><img src="https://balkrishnagames.github.io/assets/icons/spindle.png" width="72" height="72" alt="" loading="lazy">Spindle</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.cards"><img src="https://balkrishnagames.github.io/assets/icons/cards.png" width="72" height="72" alt="" loading="lazy">Balkrishna Cards</a></li><li><a href="https://play.google.com/store/apps/details?id=com.anantajapa.app"><img src="https://balkrishnagames.github.io/assets/icons/ananta.png" width="72" height="72" alt="" loading="lazy">Ananta Japa</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.stickynoteswidgetpro"><img src="https://balkrishnagames.github.io/assets/icons/sticky.png" width="72" height="72" alt="" loading="lazy">Sticky Notes Pro</a></li></ul>
+<p class="roblox"><strong>Also on Roblox</strong> <a href="https://www.roblox.com/games/83681441997079/Double-or-Half-Number-Puzzle-Obby">Double or Half</a> <a href="https://www.roblox.com/games/109945008933275/Number-Smash-Cannon-Puzzle">Number Smash</a></p>
+<div class="legal"><span><span class="tiles" aria-hidden="true"><b></b><b></b><b></b><b></b></span>&copy; 2026 Balkrishna Enterprise</span><a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a><a href="https://balkrishnagames.github.io/">balkrishnagames.github.io</a></div>
+</div></footer>
 </body>
 </html>
