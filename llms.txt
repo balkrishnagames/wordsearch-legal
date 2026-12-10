@@ -1,0 +1,26 @@
+# Word Search
+
+> Find hidden words in 16 languages, from Hindi and Tamil to Spanish and Chinese. Tap any word to look up its meaning.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.balkrishna.wordsearch
+
+## Features
+- 16 languages: Ten Indian languages and six international ones. Every menu, level and puzzle opens in the language you pick.
+- Letters that look right: Half-letters and conjuncts such as क्ष and ज्ञ stay on one tile, so words look exactly as they should.
+- Learn as you play: Turn on Tap to Search and tap a found word to look up its meaning.
+- 50 levels, then endless: Fifty hand-built levels, ten topics and an Endless mode that never runs out.
+
+## Questions
+- Is Word Search free? Yes. Word Search is free to download and play, and it shows ads.
+- Which languages can I play in? Sixteen: English, Hindi, Gujarati, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam and Punjabi, plus Spanish, French, German, Arabic, Russian and Chinese.
+- How many levels are there? Fifty hand-built campaign levels and ten topics, plus an Endless mode with unlimited puzzles.
+- Can I play offline? Yes. Only Tap to Search, which looks up a word's meaning on Google, needs an internet connection.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/wordsearch-legal/privacy-policy.html)
+- [Terms of service](https://balkrishnagames.github.io/wordsearch-legal/terms-of-service.html)
+- [Data deletion](https://balkrishnagames.github.io/wordsearch-legal/data-deletion.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
